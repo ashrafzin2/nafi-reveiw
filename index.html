@@ -1,0 +1,1164 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>مراجعة الإمام نافع</title>
+<meta name="theme-color" content="#0b3d2e">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="الإمام نافع">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@400;500;700;900&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js" crossorigin="anonymous"></script>
+<style>
+:root{
+  --emerald-900:#0b3d2e;
+  --emerald-800:#0f4d3a;
+  --emerald-700:#146b4f;
+  --emerald-600:#1a8563;
+  --gold-600:#a9821e;
+  --gold-500:#c9a227;
+  --gold-300:#e6c866;
+  --parchment:#f7f1e1;
+  --parchment-2:#efe6cd;
+  --ink:#241d12;
+  --ink-soft:#5a5140;
+  --danger:#a5352a;
+  --danger-bg:#fbe7e4;
+  --success:#1a8563;
+  --success-bg:#e5f3ec;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(11,61,46,.18);
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;height:100%}
+body{
+  font-family:'Tajawal',sans-serif;
+  background:
+    radial-gradient(circle at 15% 8%, rgba(201,162,39,.10), transparent 40%),
+    radial-gradient(circle at 90% 90%, rgba(11,61,46,.10), transparent 45%),
+    var(--parchment);
+  color:var(--ink);
+  min-height:100%;
+  display:flex;
+  flex-direction:column;
+}
+.brand-font{font-family:'Amiri',serif}
+
+/* ---------- Top bar ---------- */
+header.appbar{
+  background:linear-gradient(135deg,var(--emerald-900),var(--emerald-700));
+  color:var(--parchment);
+  padding:14px 18px;
+  display:flex;
+  align-items:center;
+  gap:12px;
+  box-shadow:var(--shadow);
+  position:sticky;top:0;z-index:20;
+  border-bottom:3px solid var(--gold-500);
+}
+.rosette{
+  width:38px;height:38px;flex:none;
+  border-radius:50%;
+  background:conic-gradient(from 0deg,var(--gold-300),var(--gold-600),var(--gold-300),var(--gold-600),var(--gold-300));
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:inset 0 0 0 2px var(--emerald-900), 0 0 0 2px var(--gold-300);
+}
+.rosette::after{
+  content:"❋";
+  color:var(--emerald-900);
+  font-size:18px;
+}
+header.appbar .titles{flex:1;min-width:0}
+header.appbar h1{font-size:16px;margin:0;font-family:'Amiri',serif;font-weight:700;line-height:1.3}
+header.appbar .sub{font-size:11px;opacity:.85;margin-top:2px}
+.icon-btn{
+  background:rgba(255,255,255,.12);
+  border:1px solid rgba(255,255,255,.35);
+  color:var(--parchment);
+  border-radius:10px;
+  width:38px;height:38px;
+  display:flex;align-items:center;justify-content:center;
+  cursor:pointer;font-size:17px;flex:none;
+  transition:.15s;
+}
+.icon-btn:hover{background:rgba(255,255,255,.22)}
+.icon-btn:active{transform:scale(.94)}
+
+/* ---------- Layout ---------- */
+main{flex:1;display:flex;justify-content:center;padding:22px 14px 100px}
+.card{
+  width:100%;max-width:720px;
+  background:#fffdf7;
+  border-radius:var(--radius);
+  box-shadow:var(--shadow);
+  border:1px solid var(--parchment-2);
+  overflow:hidden;
+  position:relative;
+}
+.card::before,.card::after{
+  content:"";
+  position:absolute;width:26px;height:26px;
+  border:3px solid var(--gold-500);
+  opacity:.55;
+}
+.card::before{top:10px;right:10px;border-left:none;border-bottom:none;border-top-right-radius:8px}
+.card::after{bottom:10px;left:10px;border-right:none;border-top:none;border-bottom-left-radius:8px}
+.card-inner{padding:26px 22px}
+
+/* ---------- Home ---------- */
+.hero{
+  text-align:center;padding:8px 6px 22px;
+}
+.hero .rosette-lg{
+  width:84px;height:84px;margin:0 auto 14px;
+  border-radius:50%;
+  background:conic-gradient(from 0deg,var(--gold-300),var(--gold-600),var(--emerald-700),var(--gold-600),var(--gold-300));
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:inset 0 0 0 3px var(--emerald-900), 0 0 0 3px var(--gold-300), var(--shadow);
+}
+.hero .rosette-lg span{font-size:34px}
+.hero h2{font-family:'Amiri',serif;font-size:26px;margin:6px 0 4px;color:var(--emerald-900)}
+.hero p{color:var(--ink-soft);font-size:14px;margin:0;line-height:1.9}
+.divider{
+  height:2px;margin:18px 0;
+  background:repeating-linear-gradient(90deg,var(--gold-500) 0 10px, transparent 10px 16px);
+  opacity:.6;
+}
+.section-title{
+  font-family:'Amiri',serif;color:var(--emerald-900);font-size:18px;font-weight:700;
+  display:flex;align-items:center;gap:8px;margin:0 0 14px;
+}
+.section-title::before{content:"﴾";color:var(--gold-600);font-size:20px}
+.section-title::after{content:"﴿";color:var(--gold-600);font-size:20px}
+
+.model-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px}
+.model-btn{
+  background:linear-gradient(160deg,#fffefb,var(--parchment-2));
+  border:1.5px solid var(--gold-300);
+  border-radius:14px;
+  padding:18px 10px;
+  text-align:center;
+  cursor:pointer;
+  transition:.15s;
+  color:var(--emerald-900);
+}
+.model-btn:hover{transform:translateY(-3px);box-shadow:0 8px 18px rgba(11,61,46,.15);border-color:var(--gold-500)}
+.model-btn .num{
+  font-family:'Amiri',serif;font-size:26px;font-weight:700;color:var(--emerald-700);display:block;
+}
+.model-btn .lbl{font-size:12px;color:var(--ink-soft)}
+
+.info-box{
+  background:var(--emerald-900);color:var(--parchment);
+  border-radius:12px;padding:14px 16px;font-size:13px;line-height:2;margin-top:18px;
+  border:1px solid var(--gold-500);
+}
+.info-box b{color:var(--gold-300)}
+
+.tools-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.tool-btn{
+  flex:1;min-width:150px;
+  background:#fff;border:1.5px solid var(--emerald-700);color:var(--emerald-800);
+  border-radius:10px;padding:10px 12px;font-family:'Tajawal';font-size:13px;font-weight:700;
+  cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px;
+}
+.tool-btn:hover{background:var(--emerald-700);color:#fff}
+
+/* ---------- Progress ---------- */
+.progress-wrap{padding:0 0 14px}
+.progress-meta{display:flex;justify-content:space-between;font-size:12px;color:var(--ink-soft);margin-bottom:6px}
+.progress-bar{height:8px;border-radius:6px;background:var(--parchment-2);overflow:hidden}
+.progress-fill{height:100%;background:linear-gradient(90deg,var(--gold-500),var(--emerald-700));transition:.25s}
+
+/* ---------- Question ---------- */
+.q-kicker{font-size:12px;color:var(--gold-600);font-weight:700;letter-spacing:.5px;margin-bottom:6px}
+.q-text{font-size:17px;line-height:2;color:var(--ink);margin-bottom:18px;font-weight:500}
+.essay-box textarea{
+  width:100%;min-height:160px;border:1.5px solid var(--parchment-2);border-radius:10px;
+  padding:12px;font-family:'Tajawal';font-size:15px;line-height:1.9;resize:vertical;
+  background:#fffdf5;color:var(--ink);
+}
+.essay-box textarea:focus{outline:2px solid var(--emerald-600);border-color:var(--emerald-600)}
+
+.option{
+  display:flex;align-items:center;gap:10px;
+  border:1.5px solid var(--parchment-2);border-radius:12px;
+  padding:13px 14px;margin-bottom:10px;cursor:pointer;
+  transition:.12s;background:#fffefb;font-size:15px;
+}
+.option:hover{border-color:var(--gold-500)}
+.option .bullet{
+  width:22px;height:22px;border-radius:50%;border:2px solid var(--emerald-700);flex:none;
+  display:flex;align-items:center;justify-content:center;font-size:12px;color:transparent;
+}
+.option.correct{background:var(--success-bg);border-color:var(--success)}
+.option.correct .bullet{background:var(--success);border-color:var(--success);color:#fff}
+.option.wrong{background:var(--danger-bg);border-color:var(--danger)}
+.option.wrong .bullet{background:var(--danger);border-color:var(--danger);color:#fff}
+.option.disabled{cursor:default}
+
+.tf-row{display:flex;gap:12px;margin-top:6px}
+.tf-btn{
+  flex:1;padding:16px;border-radius:12px;border:1.5px solid var(--parchment-2);
+  background:#fffefb;font-size:15px;font-weight:700;cursor:pointer;transition:.12s;
+}
+.tf-btn.true{color:var(--success)}
+.tf-btn.false{color:var(--danger)}
+.tf-btn:hover{border-color:var(--gold-500)}
+.tf-btn.correct{background:var(--success-bg);border-color:var(--success)}
+.tf-btn.wrong{background:var(--danger-bg);border-color:var(--danger)}
+.tf-btn.disabled{cursor:default}
+
+.feedback{
+  margin-top:14px;padding:12px 14px;border-radius:10px;font-size:13.5px;line-height:1.9;
+  display:none;
+}
+.feedback.show{display:block}
+.feedback.ok{background:var(--success-bg);color:var(--emerald-900);border:1px solid var(--success)}
+.feedback.bad{background:var(--danger-bg);color:#5c1b13;border:1px solid var(--danger)}
+.feedback ul{margin:6px 0 0;padding-inline-start:20px}
+
+.essay-score-badge{
+  display:inline-flex;align-items:center;gap:8px;background:var(--emerald-900);color:var(--gold-300);
+  padding:6px 14px;border-radius:20px;font-weight:700;font-size:14px;margin-bottom:8px;
+}
+
+/* ---------- Nav bar ---------- */
+.nav-bar{
+  position:fixed;bottom:0;left:0;right:0;
+  background:linear-gradient(0deg,var(--emerald-900),var(--emerald-800));
+  border-top:3px solid var(--gold-500);
+  display:flex;gap:8px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));
+  z-index:30;
+}
+.nav-btn{
+  flex:1;background:rgba(255,255,255,.10);color:#fff;border:1px solid rgba(255,255,255,.3);
+  border-radius:10px;padding:11px 6px;font-family:'Tajawal';font-weight:700;font-size:13px;
+  cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px;
+}
+.nav-btn span.ic{font-size:16px}
+.nav-btn:disabled{opacity:.35;cursor:not-allowed}
+.nav-btn.primary{background:var(--gold-500);color:var(--emerald-900);border-color:var(--gold-500)}
+.nav-btn.primary:hover{background:var(--gold-300)}
+.nav-btn.skip{background:transparent}
+
+/* ---------- Results ---------- */
+.score-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px 0}
+.score-cell{
+  background:var(--parchment-2);border-radius:12px;padding:14px 8px;text-align:center;
+  border:1px solid var(--gold-300);
+}
+.score-cell .big{font-family:'Amiri',serif;font-size:24px;color:var(--emerald-800);font-weight:700}
+.score-cell .lbl{font-size:11px;color:var(--ink-soft);margin-top:2px}
+.total-band{
+  background:linear-gradient(135deg,var(--emerald-900),var(--emerald-700));
+  color:#fff;border-radius:14px;padding:20px;text-align:center;margin:14px 0;
+  border:2px solid var(--gold-500);
+}
+.total-band .grade{font-family:'Amiri',serif;font-size:28px;color:var(--gold-300);font-weight:700}
+.total-band .num{font-size:15px;opacity:.9;margin-top:4px}
+.name-field{margin:12px 0}
+.name-field input{
+  width:100%;padding:11px 12px;border-radius:10px;border:1.5px solid var(--parchment-2);
+  font-family:'Tajawal';font-size:15px;
+}
+.review-list{margin-top:10px}
+.review-item{
+  border:1px solid var(--parchment-2);border-radius:10px;padding:10px 12px;margin-bottom:8px;font-size:13px;
+}
+.review-item .tag{font-weight:700;font-size:11px;padding:2px 8px;border-radius:10px;display:inline-block;margin-bottom:4px}
+.tag.ok{background:var(--success-bg);color:var(--success)}
+.tag.bad{background:var(--danger-bg);color:var(--danger)}
+.tag.skip{background:#eee;color:#777}
+
+/* ---------- Certificate (result card) ---------- */
+#certificate{
+  width:640px;padding:22px;
+  background:linear-gradient(180deg,#f3ead0,#eee2c0);
+  border:2px solid var(--gold-500);
+  border-radius:26px;
+  font-family:'Tajawal',sans-serif;
+}
+#certificate .cert-frame{
+  border:7px solid var(--gold-600);
+  border-radius:20px;
+  padding:46px 36px 34px;
+  text-align:center;
+  background:#f6efd8;
+  position:relative;
+}
+#certificate .cert-title{
+  font-family:'Amiri',serif;font-weight:700;font-size:46px;
+  color:#9c7a1e;margin:0 0 8px;
+}
+#certificate .cert-subtitle{
+  font-size:16px;color:#8a8270;margin-bottom:10px;
+}
+#certificate .cert-name-line{
+  font-size:15px;color:#5a5140;margin-bottom:18px;
+}
+#certificate .cert-name-line b{color:var(--emerald-800);font-size:17px}
+#certificate .cert-hr{
+  width:130px;height:2px;margin:0 auto 26px;border-radius:3px;
+  background:linear-gradient(90deg,transparent,#c2b68f,transparent);
+}
+#certificate .cert-badge{
+  width:112px;height:140px;margin:0 auto 26px;
+  border-radius:24px 24px 8px 8px;
+  background:linear-gradient(135deg,var(--gold-300) 0%,var(--gold-600) 55%,var(--gold-500) 100%);
+  box-shadow:inset -8px 0 14px rgba(0,0,0,.18), inset 8px 0 14px rgba(255,255,255,.30), 0 8px 16px rgba(0,0,0,.15);
+}
+#certificate .cert-pct{
+  font-weight:900;font-size:58px;color:#241d12;margin-bottom:2px;
+}
+#certificate .cert-points{
+  font-weight:700;font-size:21px;color:#0f8f80;margin-bottom:18px;
+}
+#certificate .cert-grade{
+  font-weight:800;font-size:23px;margin-bottom:22px;
+}
+#certificate .cert-breakdown{
+  font-size:14.5px;color:#6b6353;margin-bottom:16px;
+  display:flex;justify-content:center;flex-wrap:wrap;gap:8px;
+}
+#certificate .cert-breakdown .sep{color:#c9bd98}
+#certificate .cert-date{font-size:13px;color:#a39c88;margin-bottom:6px}
+#certificate .cert-footer2{
+  margin-top:26px;font-size:12px;color:var(--gold-600);line-height:1.9;
+}
+#certOffscreen{position:absolute;top:-9999px;left:-9999px}
+
+
+/* ---------- Modal ---------- */
+.modal-overlay{
+  position:fixed;inset:0;background:rgba(11,61,46,.55);display:none;align-items:center;justify-content:center;
+  z-index:50;padding:16px;
+}
+.modal-overlay.show{display:flex}
+.modal{background:#fffdf7;border-radius:16px;max-width:420px;width:100%;padding:22px;box-shadow:var(--shadow);border:2px solid var(--gold-500)}
+.modal h3{font-family:'Amiri',serif;color:var(--emerald-900);margin:0 0 10px}
+.modal p, .modal li{font-size:13.5px;color:var(--ink-soft);line-height:1.9}
+.modal .close-modal{margin-top:14px;width:100%;background:var(--emerald-800);color:#fff;border:none;border-radius:10px;padding:11px;font-weight:700;cursor:pointer}
+
+.share-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.share-btn{
+  flex:1;min-width:130px;padding:11px;border-radius:10px;border:none;color:#fff;font-weight:700;cursor:pointer;font-family:'Tajawal';font-size:13px;
+  display:flex;align-items:center;justify-content:center;gap:6px;
+}
+.share-btn.wa{background:#25D366}
+.share-btn.tg{background:#229ED9}
+.share-btn.pdf{background:var(--gold-600)}
+.share-btn.install{background:var(--emerald-700)}
+
+footer.appfoot{
+  text-align:center;font-size:11px;color:var(--ink-soft);padding:14px 10px 110px;
+}
+@media (max-width:420px){
+  .card-inner{padding:20px 16px}
+  .hero h2{font-size:22px}
+  .score-grid{grid-template-columns:repeat(3,1fr)}
+}
+</style>
+</head>
+<body>
+
+<header class="appbar">
+  <div class="rosette"></div>
+  <div class="titles">
+    <h1>مراجعة الإمام نافع</h1>
+    <div class="sub" id="headerSub">بنك أسئلة القراءات العشر</div>
+  </div>
+  <button class="icon-btn" id="homeTopBtn" title="الصفحة الرئيسية">⌂</button>
+</header>
+
+<main>
+  <div class="card">
+    <div class="card-inner" id="appRoot">
+      <div style="text-align:center;padding:50px 10px;color:#5a5140;font-family:'Tajawal',sans-serif;line-height:2">
+        <div style="font-size:40px;margin-bottom:10px">📖</div>
+        <div style="font-weight:700;color:#0b3d2e;margin-bottom:8px">جاري تحميل التطبيق...</div>
+        <div style="font-size:13px">إذا استمرت هذه الرسالة ولم يظهر شيء، فأنت تعرض الملف في معاينة سريعة (Quick Look) ولا تعمل بها الجافاسكريبت.<br>
+        اضغط على زر المشاركة <b>⬆️</b> أسفل الشاشة ثم اختر <b>"فتح في Safari"</b> أو <b>"Open in Browser"</b> لتشغيل التطبيق بكامل ميزاته.</div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="appfoot">تطبيق مراجعة القراءات العشر — إعداد لطلبة معاهد القراءات • قابل للتوسعة بإضافة رواة آخرين</footer>
+
+<div id="certOffscreen"><div id="certificate"></div></div>
+
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal" id="modalBox"></div>
+</div>
+
+<script>
+/* ============================================================
+   بيانات المحتوى: الإمام نافع المدني (بدون تفاصيل عن راوييه)
+   لإضافة راوٍ/إمام جديد لاحقًا: أضف كائنًا جديدًا بنفس البنية
+   داخل READERS وأضف زر اختيار له في الصفحة الرئيسية.
+   ============================================================ */
+const READERS = {
+  nafi: {
+    title: "الإمام نافع المدني",
+    essayQuestions: [
+      {
+        id:"E1",
+        text:"من الإمام نافع؟ وما كنيته؟ وما أصله؟ وبم يتصف؟ وعلى من تلقى القراءة؟ وما الدليل على تواتر قراءته؟ وما المدة التي تصدى فيها للإقراء والتعليم؟ وماذا قال لأبنائه حين وفاته لما قالوا له: أوصنا؟ ومتى كان مولده ووفاته؟ ومن أشهر رواته؟",
+        source:"امتحان شهادة تخصص القراءات 1413/1412هـ (1993/1992م)",
+        ideas:[
+          {label:"اسمه: نافع بن عبدالرحمن بن أبي نُعيم", kws:["نافع بن عبدالرحمن","ابي نعيم"]},
+          {label:"كنيته: أبو رويم", kws:["ابو رويم"]},
+          {label:"أصله: من أصبهان", kws:["اصبهان"]},
+          {label:"صفاته: أسود اللون شديد السواد، حسن الوجه، فيه دعابة", kws:["اسود","حسن الوجه","دعابة"]},
+          {label:"تلقى القراءة عن سبعين من التابعين", kws:["سبعين من التابعين","سبعين"]},
+          {label:"الدليل على تواتر قراءته: تلقيها عن سبعين من التابعين", kws:["تواتر","سبعين"]},
+          {label:"تصدى للإقراء والتعليم أكثر من سبعين سنة", kws:["سبعين سنة","الاقراء والتعليم"]},
+          {label:"قوله لأبنائه: اتقوا الله وأصلحوا ذات بينكم وأطيعوا الله ورسوله", kws:["اتقوا الله","اصلحوا ذات بينكم","اطيعوا الله ورسوله"]},
+          {label:"مولده: نحو سنة 70هـ", kws:["70","٧٠","سبعين"]},
+          {label:"وفاته: سنة 169هـ", kws:["169","١٦٩"]},
+          {label:"أشهر رواته: قالون وورش", kws:["قالون","ورش"]}
+        ]
+      },
+      {
+        id:"E2",
+        text:"علم القراءات له أئمة في الظهور كالنجوم. تكلم عن الإمام نافع موضحًا: من هو؟ وما كنيته؟ وما أصله؟ وبم يتصف؟ وعلى من تلقى القراءة؟ وما الدليل على تواتر قراءته؟ وما المدة التي تصدى فيها للإقراء والتعليم؟ وماذا قال لأبنائه حين وفاته لما قالوا: أوصنا؟ ومتى كان مولده؟ ومن أشهر رواته؟ ومتى توفي؟",
+        source:"امتحان تراجم القراء 2010/2009م",
+        ideas:[
+          {label:"اسمه: نافع بن عبدالرحمن بن أبي نُعيم", kws:["نافع بن عبدالرحمن","ابي نعيم"]},
+          {label:"كنيته: أبو رويم", kws:["ابو رويم"]},
+          {label:"أصله: من أصبهان", kws:["اصبهان"]},
+          {label:"صفاته: أسود اللون شديد السواد، حسن الوجه، فيه دعابة", kws:["اسود","حسن الوجه","دعابة"]},
+          {label:"تلقى القراءة عن سبعين من التابعين", kws:["سبعين من التابعين","سبعين"]},
+          {label:"الدليل على تواتر قراءته", kws:["تواتر","سبعين"]},
+          {label:"تصدى للإقراء والتعليم أكثر من سبعين سنة", kws:["سبعين سنة","الاقراء والتعليم"]},
+          {label:"قوله لأبنائه عند الوفاة", kws:["اتقوا الله","اصلحوا ذات بينكم","اطيعوا الله ورسوله"]},
+          {label:"مولده: نحو سنة 70هـ ووفاته سنة 169هـ", kws:["70","169","٧٠","١٦٩"]},
+          {label:"أشهر رواته: قالون وورش", kws:["قالون","ورش"]}
+        ]
+      },
+      {
+        id:"E3",
+        text:"من الإمام نافع؟ وما كنيته؟ وما أصله؟ وبم يتصف؟ وعلى من تلقى القراءة؟ وما الدليل على تواتر قراءته؟ وما المدة التي تصدى فيها للإقراء والتعليم؟ وماذا قيل له: «ما أصبح وجهك وأحسن خلقك»؟ ومن أشهر من روى قراءته؟ ومتى مولده ووفاته؟",
+        source:"امتحان شهادة تخصص القراءات (الأزهر الشريف) 2008/2007م",
+        ideas:[
+          {label:"اسمه وكنيته: نافع بن عبدالرحمن بن أبي نُعيم، أبو رويم", kws:["نافع بن عبدالرحمن","ابو رويم"]},
+          {label:"أصله من أصبهان وصفاته الجسدية والخُلقية", kws:["اصبهان","اسود","دعابة"]},
+          {label:"تلقى القراءة عن سبعين من التابعين، ودليل تواترها", kws:["سبعين","تواتر"]},
+          {label:"مدة تصديه للإقراء: أكثر من سبعين سنة", kws:["سبعين سنة"]},
+          {label:"جوابه حين قيل له «ما أصبح وجهك وأحسن خلقك»: لأن رسول الله ﷺ صافحه في المنام", kws:["صافحني","رسول الله","المنام"]},
+          {label:"أشهر من روى قراءته: قالون وورش", kws:["قالون","ورش"]},
+          {label:"مولده نحو سنة 70هـ ووفاته سنة 169هـ", kws:["70","169","٧٠","١٦٩"]}
+        ]
+      }
+    ],
+    tfBank:[
+      {t:"الإمام نافع هو نافع بن عبدالرحمن بن أبي نُعيم.", a:true},
+      {t:"كنية نافع أبو رويم.", a:true},
+      {t:"أصل نافع من الكوفة.", a:false, note:"أصله من أصبهان."},
+      {t:"كان نافع أسود اللون شديد السواد.", a:true},
+      {t:"وُصف نافع بأنه حسن الوجه وفيه دعابة.", a:true},
+      {t:"تلقى نافع القراءة عن سبعين من التابعين.", a:true},
+      {t:"الدليل على تواتر قراءة نافع أنه تلقاها عن تابعي واحد فقط.", a:false, note:"تلقاها عن سبعين من التابعين، وهذا هو دليل تواترها."},
+      {t:"كان نافع إمام أهل المدينة في القراءة، وانتهت إليه رياسة الإقراء بها.", a:true},
+      {t:"تصدى نافع للإقراء والتعليم أكثر من سبعين سنة.", a:true},
+      {t:"قال الإمام مالك بن أنس: قراءة أهل المدينة سنة مختارة، ويقصد بها قراءة نافع.", a:true},
+      {t:"كان يُشَمّ من فم نافع رائحة كأنها مسك رغم أنه لا يستعمل الطيب.", a:true},
+      {t:"فسّر نافع هذه الرائحة بأنه رأى في المنام النبي ﷺ يقرأ في فمه.", a:true},
+      {t:"قيل لنافع: ما أصبح وجهك وأحسن خلقك! فأجاب بأن رسول الله ﷺ صافحه في المنام.", a:true},
+      {t:"صلى نافع في مسجد رسول الله ﷺ ستين سنة.", a:true},
+      {t:"لما حضرته الوفاة أوصى أبناءه بترك الصلاة.", a:false, note:"أوصاهم بتقوى الله وإصلاح ذات بينهم وطاعة الله ورسوله."},
+      {t:"كان مولد نافع في حدود سنة 70 من الهجرة.", a:true},
+      {t:"توفي نافع سنة 169هـ.", a:true},
+      {t:"توفي نافع سنة 100هـ.", a:false, note:"الصحيح أنه توفي سنة 169هـ."},
+      {t:"أجمع الناس على اختيار قراءة نافع واقتدائهم به بعد التابعين.", a:true},
+      {t:"من أشهر رواة نافع: قالون وورش.", a:true},
+      {t:"لم يتلقَّ عن نافع أحد من الأئمة المشهورين كمالك بن أنس.", a:false, note:"كان الإمام مالك بن أنس والليث بن سعد ممن تلقوا القراءة عن نافع."},
+      {t:"كان نافع زاهدًا جوادًا.", a:true},
+      {t:"نافع أحد القراء السبعة.", a:true},
+      {t:"تلقى نافع القراءة عن أبي جعفر وشيبة بن نصاح ضمن شيوخه.", a:true},
+      {t:"كان لنافع اختياران في القراءة، اشتهر بروايتهما راوياه.", a:true},
+      {t:"لم يوصف نافع بأنه عالم بوجوه القراءات.", a:false, note:"وُصف بأنه عالم بوجوه القراءات متتبع لآثار الأئمة الماضين في بلده."},
+      {t:"يُقال إن حليف نافع (بحسب بعض الروايات) هو حمزة بن عبدالمطلب أو العباس بن عبدالمطلب.", a:true},
+      {t:"تُعد قراءة نافع متواترة في جميع طبقات الإسناد.", a:true}
+    ],
+    mcqBank:[
+      {q:"من هو الإمام نافع؟", opts:["نافع بن عبدالرحمن بن أبي نُعيم","نافع بن هشام البزار","نافع بن سليمان الطويل","نافع بن حمزة الكوفي"], correct:0},
+      {q:"ما كنية نافع؟", opts:["أبو محمد","أبو رويم","أبو عمرو","أبو الحارث"], correct:1},
+      {q:"من أين أصل نافع؟", opts:["الكوفة","البصرة","أصبهان","دمشق"], correct:2},
+      {q:"كيف وُصف لون نافع؟", opts:["أبيض مشرب بحمرة","أسود شديد السواد","أسمر فاتح","لم يُذكر لونه"], correct:1},
+      {q:"عن كم من التابعين تلقى نافع القراءة؟", opts:["عشرة","ثلاثين","سبعين","مائة"], correct:2},
+      {q:"ما الدليل الذي ذكره العلماء على تواتر قراءة نافع؟", opts:["تلقيها عن تابعي واحد","تلقيها عن سبعين من التابعين","عدم وجود سند لها","أنها لم تُنقل إلا حديثًا"], correct:1},
+      {q:"إلى من انتهت رياسة الإقراء بالمدينة؟", opts:["نافع المدني","عاصم الكوفي","حمزة الزيات","أبو عمرو البصري"], correct:0},
+      {q:"كم المدة التي تصدى فيها نافع للإقراء والتعليم؟", opts:["أقل من عشر سنوات","نحو ثلاثين سنة","أكثر من سبعين سنة","خمس سنوات فقط"], correct:2},
+      {q:"ماذا قال الإمام مالك بن أنس عن قراءة أهل المدينة؟", opts:["إنها سنة مختارة، ويقصد بها قراءة نافع","إنها قراءة ضعيفة","لم يتحدث عنها إطلاقًا","فضّل عليها قراءة أهل الكوفة"], correct:0},
+      {q:"لماذا كان يُشَمّ من فم نافع رائحة طيبة رغم عدم استعماله الطيب؟", opts:["لأنه كان يمضغ أعشابًا معطرة","لرؤيا منامية بأن النبي ﷺ يقرأ في فمه","لم يُذكر سبب لذلك","كان يستعمل عطرًا خفيفًا سرًا"], correct:1},
+      {q:"لما قيل لنافع: «ما أصبح وجهك وأحسن خلقك»، بم أجاب؟", opts:["بأنه ولد هكذا دون سبب","بأن رسول الله ﷺ صافحه في المنام","رفض الإجابة","قال إنه من كثرة النوم"], correct:1},
+      {q:"كم سنة صلى نافع في مسجد رسول الله ﷺ؟", opts:["ثلاثين سنة","أربعين سنة","ستين سنة","عشر سنوات"], correct:2},
+      {q:"بماذا أوصى نافع أبناءه عند وفاته؟", opts:["بجمع المال","بتقوى الله وإصلاح ذات بينهم وطاعة الله ورسوله","بالهجرة من المدينة","لم يوصهم بشيء"], correct:1},
+      {q:"في أي سنة كان مولد نافع تقريبًا؟", opts:["50هـ","70هـ","90هـ","110هـ"], correct:1},
+      {q:"في أي سنة توفي نافع؟", opts:["149هـ","159هـ","169هـ","179هـ"], correct:2},
+      {q:"نافع أحد القراء:", opts:["الأربعة فقط","السبعة","الثلاثة","الاثني عشر"], correct:1},
+      {q:"من الأئمة الذين تلقوا القراءة عن نافع؟", opts:["الإمام مالك بن أنس والليث بن سعد","الإمام الشافعي وأبو حنيفة فقط","لم يتلقَّ عنه أحد من الأئمة المعروفين","البخاري ومسلم"], correct:0},
+      {q:"بم وُصف نافع من حيث العلم؟", opts:["عالم بوجوه القراءات متتبع لآثار الأئمة الماضين","لم يكن معروفًا بالعلم","كان جاهلًا بمذاهب القراءة","اقتصر على قراءة واحدة دون تتبع لغيرها"], correct:0},
+      {q:"أجمع الناس على قراءة نافع واقتدائهم به في أي فترة؟", opts:["في عصره فقط","بعد التابعين","بعد وفاته بثلاثة قرون فقط","لم يُجمع عليها أحد"], correct:1},
+      {q:"من صفات نافع الشخصية؟", opts:["كان زاهدًا جوادًا","كان بخيلًا معروفًا بذلك","لم تُذكر له صفات شخصية","عُرف بالقسوة"], correct:0},
+      {q:"من ضمن شيوخ نافع في القراءة؟", opts:["أبو جعفر وشيبة بن نصاح","عاصم بن أبي النجود","حمزة الزيات","الكسائي"], correct:0},
+      {q:"من هما أشهر راويي نافع؟", opts:["شعبة وحفص","قالون وورش","ابن وردان وابن جماز","رويس وروح"], correct:1},
+      {q:"من يُقال إنه كان حليفًا لنافع (بحسب بعض الروايات)؟", opts:["حمزة بن عبدالمطلب أو العباس بن عبدالمطلب","عمر بن الخطاب","أبو بكر الصديق","لا صحة لوجود أي حليف له"], correct:0},
+      {q:"لماذا سُمّي نافع بهذا الاسم رغم أنه لم يكن قصيرًا؟", opts:["لأن أصل معنى لقبه يعني الرجل القصير، ولزمه اللقب رغم عدم انطباقه عليه","نسبة لبلدة اسمها نافع","تيمنًا باسم صحابي","لا علاقة بين اسمه وأي معنى"], correct:0},
+      {q:"أين كانت وفاة نافع؟", opts:["الكوفة","البصرة","المدينة المنورة","دمشق"], correct:2},
+      {q:"ما صفة انتشار قراءة نافع؟", opts:["روى القراءة عنه سماعًا وعرضًا طوائف لا يُحصون من عدة بلاد إسلامية","اقتصرت روايتها على المدينة فقط","لم يروِها عنه أحد","اندثرت روايتها بعد وفاته مباشرة"], correct:0},
+      {q:"ما اختيارا نافع المشهوران في القراءة اللذان اشتهر بهما راوياه؟", opts:["اختيار برواية قالون واختيار برواية ورش","اختيار واحد فقط بلا تفريق","ثلاثة اختيارات مختلفة","لم يكن له أي اختيار خاص"], correct:0},
+      {q:"أي وصف يليق بمكانة نافع بين القراء؟", opts:["إمام أهل المدينة في القراءة","لم يكن معروفًا خارج بلدته","كان تلميذًا مغمورًا","لم يُقرئ أحدًا"], correct:0}
+    ]
+  }
+};
+
+/* ============================================================
+   أدوات مساعدة
+   ============================================================ */
+function shuffle(arr){
+  const a=arr.slice();
+  for(let i=a.length-1;i>0;i--){
+    const j=Math.floor(Math.random()*(i+1));
+    [a[i],a[j]]=[a[j],a[i]];
+  }
+  return a;
+}
+function normalizeAr(s){
+  if(!s) return "";
+  return s
+    .replace(/[\u064B-\u065F\u0670\u06D6-\u06ED]/g,"")
+    .replace(/\u0640/g,"")
+    .replace(/[أإآٱ]/g,"ا")
+    .replace(/ى/g,"ي")
+    .replace(/ة/g,"ه")
+    .replace(/\s+/g," ")
+    .trim();
+}
+
+/* ============================================================
+   حالة التطبيق
+   ============================================================ */
+let state = {
+  view:"home",
+  readerId:"nafi",
+  modelNumber:null,
+  steps:[],       // مصفوفة الأسئلة المُركّبة للنموذج الحالي
+  stepIndex:0,
+  answers:{},     // stepId -> {answered:true/false, correct:bool/null, essayScore, essayDetail, chosen}
+  studentName:""
+};
+
+const appRoot = document.getElementById("appRoot");
+const headerSub = document.getElementById("headerSub");
+
+function buildModel(modelNumber){
+  const reader = READERS[state.readerId];
+  const essayIdx = (modelNumber-1) % reader.essayQuestions.length;
+  const essay = reader.essayQuestions[essayIdx];
+  const tfSet = shuffle(reader.tfBank).slice(0,10);
+  const mcqSet = shuffle(reader.mcqBank).slice(0,10);
+  const steps=[];
+  steps.push({type:"essay", id:"essay", data:essay});
+  tfSet.forEach((item,i)=>steps.push({type:"tf", id:"tf"+i, data:item}));
+  mcqSet.forEach((item,i)=>steps.push({type:"mcq", id:"mcq"+i, data:item}));
+  return steps;
+}
+
+function startModel(n){
+  state.modelNumber = n;
+  state.steps = buildModel(n);
+  state.stepIndex = 0;
+  state.answers = {};
+  state.view = "quiz";
+  headerSub.textContent = "النموذج "+arabicOrdinal(n)+" — "+state.steps.length+" سؤالًا";
+  render();
+}
+
+function arabicOrdinal(n){
+  const map={1:"الأول",2:"الثاني",3:"الثالث",4:"الرابع",5:"الخامس"};
+  return map[n]||n;
+}
+
+/* ============================================================
+   العرض: الصفحة الرئيسية
+   ============================================================ */
+function renderHome(){
+  headerSub.textContent = "بنك أسئلة القراءات العشر";
+  appRoot.innerHTML = `
+    <div class="hero">
+      <div class="rosette-lg"><span>📖</span></div>
+      <h2 class="brand-font">مراجعة الإمام نافع</h2>
+      <p>اختر نموذجًا من النماذج الخمسة لتبدأ المراجعة: سؤال مقالي، وعشرة أسئلة صواب وخطأ، وعشرة أسئلة اختيار من متعدد، مع تصحيح فوري ونتيجة نهائية.</p>
+    </div>
+    <div class="divider"></div>
+    <div class="section-title">اختر نموذج الاختبار</div>
+    <div class="model-grid" id="modelGrid"></div>
+    <div class="info-box">
+      <b>محتوى النموذج الواحد:</b> سؤال مقالي واحد (من أسئلة الامتحانات الفعلية) + 10 أسئلة صواب/خطأ + 10 أسئلة اختيار من متعدد = 21 سؤالًا، مع تصحيح فوري بعد كل سؤال ونتيجة إجمالية في النهاية.
+      <br><b>ملاحظة:</b> عند إعادة أي نموذج تُخلط الأسئلة ويتغيّر ترتيبها تلقائيًا من بنك الأسئلة.
+    </div>
+    <div class="tools-row">
+      <button class="tool-btn" id="installBtn">📲 حفظ التطبيق على الجهاز</button>
+      <button class="tool-btn" id="shareAppBtn">🔗 مشاركة التطبيق</button>
+    </div>
+  `;
+  const grid = document.getElementById("modelGrid");
+  for(let i=1;i<=5;i++){
+    const btn=document.createElement("div");
+    btn.className="model-btn";
+    btn.innerHTML=`<span class="num">${arabicNum(i)}</span><span class="lbl">نموذج ${arabicOrdinal(i)}</span>`;
+    btn.onclick=()=>startModel(i);
+    grid.appendChild(btn);
+  }
+  document.getElementById("installBtn").onclick = showInstallModal;
+  document.getElementById("shareAppBtn").onclick = showShareAppModal;
+}
+function arabicNum(n){
+  const nums=["٠","١","٢","٣","٤","٥","٦","٧","٨","٩"];
+  return String(n).split("").map(d=>nums[+d]).join("");
+}
+
+/* ============================================================
+   العرض: أسئلة الاختبار
+   ============================================================ */
+function render(){
+  if(state.view==="home"){ renderHome(); return; }
+  if(state.view==="results"){ renderResults(); return; }
+  renderQuiz();
+}
+
+function renderQuiz(){
+  const step = state.steps[state.stepIndex];
+  const total = state.steps.length;
+  const answeredCount = Object.values(state.answers).filter(a=>a && a.answered).length;
+
+  let inner = `
+    <div class="progress-wrap">
+      <div class="progress-meta">
+        <span>سؤال ${arabicNum(state.stepIndex+1)} من ${arabicNum(total)}</span>
+        <span>تمت الإجابة عن ${arabicNum(answeredCount)}</span>
+      </div>
+      <div class="progress-bar"><div class="progress-fill" style="width:${((state.stepIndex+1)/total*100).toFixed(0)}%"></div></div>
+    </div>
+  `;
+
+  if(step.type==="essay"){
+    inner += renderEssayStep(step);
+  } else if(step.type==="tf"){
+    inner += renderTfStep(step);
+  } else if(step.type==="mcq"){
+    inner += renderMcqStep(step);
+  }
+
+  appRoot.innerHTML = inner;
+  attachStepHandlers(step);
+  renderNavBar();
+}
+
+function renderEssayStep(step){
+  const saved = state.answers[step.id];
+  return `
+    <div class="q-kicker">سؤال مقالي — ${step.data.source}</div>
+    <div class="q-text">${step.data.text}</div>
+    <div class="essay-box">
+      <textarea id="essayInput" placeholder="اكتب إجابتك هنا بالتفصيل...">${saved && saved.text ? saved.text : ""}</textarea>
+    </div>
+    <button class="nav-btn primary" id="gradeEssayBtn" style="margin-top:12px;width:100%;flex:none">تصحيح الإجابة</button>
+    <div class="feedback ${saved && saved.answered ? "show "+(saved.essayScore>=6?"ok":"bad") : ""}" id="essayFeedback">
+      ${saved && saved.answered ? saved.essayDetailHtml : ""}
+    </div>
+  `;
+}
+
+function renderTfStep(step){
+  const saved = state.answers[step.id];
+  const answered = saved && saved.answered;
+  return `
+    <div class="q-kicker">صواب أم خطأ</div>
+    <div class="q-text">${step.data.t}</div>
+    <div class="tf-row">
+      <button class="tf-btn true ${answered?'disabled':''} ${answered && step.data.a===true ? 'correct':''} ${answered && saved.chosen===true && step.data.a!==true ? 'wrong':''}" data-val="true" ${answered?'disabled':''}>✔ صواب</button>
+      <button class="tf-btn false ${answered?'disabled':''} ${answered && step.data.a===false ? 'correct':''} ${answered && saved.chosen===false && step.data.a!==false ? 'wrong':''}" data-val="false" ${answered?'disabled':''}>✘ خطأ</button>
+    </div>
+    <div class="feedback ${answered ? 'show '+(saved.correct?'ok':'bad') : ''}" id="tfFeedback">
+      ${answered ? tfFeedbackHtml(step.data, saved) : ''}
+    </div>
+  `;
+}
+function tfFeedbackHtml(data, saved){
+  let html = saved.correct ? "✅ إجابة صحيحة." : "❌ إجابة غير صحيحة. الصواب: "+(data.a?"صواب":"خطأ")+".";
+  if(data.note) html += "<br>"+data.note;
+  return html;
+}
+
+function renderMcqStep(step){
+  const saved = state.answers[step.id];
+  const answered = saved && saved.answered;
+  const opts = step.data.opts.map((opt,i)=>{
+    let cls="option";
+    if(answered){
+      cls += " disabled";
+      if(i===step.data.correct) cls+=" correct";
+      else if(i===saved.chosen) cls+=" wrong";
+    }
+    return `<div class="${cls}" data-idx="${i}"><span class="bullet">${answered && i===step.data.correct ? '✔' : (answered && i===saved.chosen ? '✘' : '')}</span><span>${opt}</span></div>`;
+  }).join("");
+  return `
+    <div class="q-kicker">اختر الإجابة الصحيحة</div>
+    <div class="q-text">${step.data.q}</div>
+    <div id="mcqOptions">${opts}</div>
+    <div class="feedback ${answered ? 'show '+(saved.correct?'ok':'bad') : ''}" id="mcqFeedback">
+      ${answered ? (saved.correct ? "✅ إجابة صحيحة." : "❌ إجابة غير صحيحة. الإجابة الصحيحة: "+step.data.opts[step.data.correct]) : ''}
+    </div>
+  `;
+}
+
+function attachStepHandlers(step){
+  if(step.type==="essay"){
+    const btn=document.getElementById("gradeEssayBtn");
+    if(btn) btn.onclick=()=>gradeEssay(step);
+  } else if(step.type==="tf"){
+    if(!(state.answers[step.id]&&state.answers[step.id].answered)){
+      document.querySelectorAll(".tf-btn").forEach(b=>{
+        b.onclick=()=>answerTf(step, b.dataset.val==="true");
+      });
+    }
+  } else if(step.type==="mcq"){
+    if(!(state.answers[step.id]&&state.answers[step.id].answered)){
+      document.querySelectorAll("#mcqOptions .option").forEach(el=>{
+        el.onclick=()=>answerMcq(step, parseInt(el.dataset.idx));
+      });
+    }
+  }
+}
+
+function gradeEssay(step){
+  const text = document.getElementById("essayInput").value.trim();
+  const norm = normalizeAr(text);
+  const ideas = step.data.ideas;
+  let matched=0;
+  const detailLines = ideas.map(idea=>{
+    const hit = idea.kws.some(k=>norm.includes(normalizeAr(k)));
+    if(hit) matched++;
+    return `<li>${hit?"✅":"⭕"} ${idea.label}</li>`;
+  });
+  const score10 = ideas.length ? Math.round((matched/ideas.length)*10) : 0;
+  const detailHtml = `
+    <div class="essay-score-badge">الدرجة: ${arabicNum(score10)} / ١٠</div>
+    <div>تغطية الأفكار الرئيسية في إجابتك:</div>
+    <ul>${detailLines.join("")}</ul>
+    ${text.length<15 ? "<div style='margin-top:6px;color:#a5352a'>ملاحظة: الإجابة قصيرة جدًا، حاول ذكر التفاصيل كاملة.</div>" : ""}
+  `;
+  state.answers[step.id]={answered:true, text, essayScore:score10, essayDetailHtml:detailHtml};
+  render();
+}
+
+function answerTf(step, val){
+  const correct = (val===step.data.a);
+  state.answers[step.id]={answered:true, chosen:val, correct};
+  render();
+}
+function answerMcq(step, idx){
+  const correct = (idx===step.data.correct);
+  state.answers[step.id]={answered:true, chosen:idx, correct};
+  render();
+}
+
+/* ============================================================
+   شريط التنقل السفلي
+   ============================================================ */
+function renderNavBar(){
+  let bar=document.getElementById("navBar");
+  if(bar) bar.remove();
+  bar=document.createElement("div");
+  bar.className="nav-bar";
+  bar.id="navBar";
+  const isFirst = state.stepIndex===0;
+  const isLast = state.stepIndex===state.steps.length-1;
+  const currentStep = state.steps[state.stepIndex];
+  const answered = state.answers[currentStep.id] && state.answers[currentStep.id].answered;
+
+  bar.innerHTML = `
+    <button class="nav-btn" id="navHome"><span class="ic">⌂</span>الرئيسية</button>
+    <button class="nav-btn" id="navPrev" ${isFirst?'disabled':''}><span class="ic">→</span>السابق</button>
+    <button class="nav-btn skip" id="navSkip">تخطي</button>
+    <button class="nav-btn primary" id="navNext">${isLast? (answered? "إنهاء وعرض النتيجة" : "تخطي وإنهاء") : "التالي"}<span class="ic">←</span></button>
+  `;
+  document.body.appendChild(bar);
+  document.getElementById("navHome").onclick=confirmGoHome;
+  document.getElementById("navPrev").onclick=()=>{ if(!isFirst){ state.stepIndex--; render(); } };
+  document.getElementById("navSkip").onclick=()=>{
+    if(!state.answers[currentStep.id]) state.answers[currentStep.id]={answered:false, skipped:true};
+    goNext();
+  };
+  document.getElementById("navNext").onclick=goNext;
+}
+function goNext(){
+  if(state.stepIndex < state.steps.length-1){
+    state.stepIndex++;
+    render();
+  } else {
+    state.view="results";
+    render();
+  }
+}
+function confirmGoHome(){
+  if(confirm("هل تريد العودة إلى الصفحة الرئيسية؟ سيتم فقدان تقدمك في هذا النموذج.")){
+    state.view="home";
+    let bar=document.getElementById("navBar");
+    if(bar) bar.remove();
+    headerSub.textContent="بنك أسئلة القراءات العشر";
+    render();
+  }
+}
+
+/* ============================================================
+   صفحة النتيجة
+   ============================================================ */
+function computeResults(){
+  let tfCorrect=0, tfTotal=0, mcqCorrect=0, mcqTotal=0, essayScore=0, essayMax=10;
+  state.steps.forEach(step=>{
+    const a = state.answers[step.id];
+    if(step.type==="tf"){ tfTotal++; if(a&&a.correct) tfCorrect++; }
+    if(step.type==="mcq"){ mcqTotal++; if(a&&a.correct) mcqCorrect++; }
+    if(step.type==="essay"){ essayScore = (a && a.essayScore!==undefined) ? a.essayScore : 0; }
+  });
+  const total = tfCorrect+mcqCorrect+essayScore;
+  const max = tfTotal+mcqTotal+essayMax;
+  const pct = Math.round((total/max)*100);
+  let grade="ضعيف";
+  if(pct>=90) grade="ممتاز";
+  else if(pct>=80) grade="جيد جدًا";
+  else if(pct>=65) grade="جيد";
+  else if(pct>=50) grade="مقبول";
+  return {tfCorrect,tfTotal,mcqCorrect,mcqTotal,essayScore,essayMax,total,max,pct,grade};
+}
+
+function renderResults(){
+  let bar=document.getElementById("navBar"); if(bar) bar.remove();
+  headerSub.textContent="النتيجة النهائية — النموذج "+arabicOrdinal(state.modelNumber);
+  const r = computeResults();
+
+  appRoot.innerHTML = `
+    <div class="section-title">النتيجة النهائية</div>
+    <div class="name-field">
+      <label style="font-size:13px;color:var(--ink-soft)">اسم الطالب/ـة (لإصدار الشهادة)</label>
+      <input type="text" id="studentNameInput" placeholder="اكتب اسمك هنا" value="${state.studentName||""}">
+    </div>
+    <div class="total-band">
+      <div class="grade">${r.grade}</div>
+      <div class="num">${arabicNum(r.total)} من ${arabicNum(r.max)} (${arabicNum(r.pct)}%)</div>
+    </div>
+    <div class="score-grid">
+      <div class="score-cell"><div class="big">${arabicNum(r.essayScore)}/${arabicNum(r.essayMax)}</div><div class="lbl">السؤال المقالي</div></div>
+      <div class="score-cell"><div class="big">${arabicNum(r.tfCorrect)}/${arabicNum(r.tfTotal)}</div><div class="lbl">صواب وخطأ</div></div>
+      <div class="score-cell"><div class="big">${arabicNum(r.mcqCorrect)}/${arabicNum(r.mcqTotal)}</div><div class="lbl">اختيار من متعدد</div></div>
+    </div>
+
+    <div class="tools-row">
+      <button class="tool-btn" id="sendResultBtn" style="background:var(--emerald-700);color:#fff">📤 إرسال النتيجة (واتساب / تيليجرام)</button>
+      <button class="tool-btn" id="downloadCertBtn">⬇️ تنزيل الشهادة (صورة)</button>
+    </div>
+    <div class="tools-row">
+      <button class="tool-btn" id="retryBtn">🔄 إعادة الاختبار (نفس النموذج، أسئلة جديدة)</button>
+      <button class="tool-btn" id="otherModelBtn">📚 اختيار نموذج آخر</button>
+    </div>
+
+    <div class="divider"></div>
+    <div class="section-title">مراجعة تفصيلية</div>
+    <div class="review-list" id="reviewList"></div>
+  `;
+
+  const list = document.getElementById("reviewList");
+  state.steps.forEach((step,i)=>{
+    const a = state.answers[step.id];
+    let tag="skip", tagText="لم تُجَب";
+    if(step.type==="essay" && a && a.answered){ tag = a.essayScore>=6?"ok":"bad"; tagText="الدرجة: "+a.essayScore+"/10"; }
+    else if(a && a.answered){ tag = a.correct?"ok":"bad"; tagText = a.correct?"صحيح":"خطأ"; }
+    const qText = step.type==="essay" ? step.data.text : (step.type==="tf" ? step.data.t : step.data.q);
+    const div=document.createElement("div");
+    div.className="review-item";
+    div.innerHTML=`<span class="tag ${tag}">${tagText}</span><div>${arabicNum(i+1)}. ${qText}</div>`;
+    list.appendChild(div);
+  });
+
+  document.getElementById("studentNameInput").oninput=(e)=>{ state.studentName=e.target.value; };
+  document.getElementById("sendResultBtn").onclick=()=>startSendResultFlow(r);
+  document.getElementById("downloadCertBtn").onclick=()=>downloadCertificate(r);
+  document.getElementById("retryBtn").onclick=()=>startModel(state.modelNumber);
+  document.getElementById("otherModelBtn").onclick=()=>{ state.view="home"; render(); };
+}
+
+/* ============================================================
+   الشهادة: بناء التصميم + تحويلها لصورة
+   ============================================================ */
+function arabicIndicDigits(n){
+  const nums=["٠","١","٢","٣","٤","٥","٦","٧","٨","٩"];
+  return String(n).split("").map(d=> (d>="0"&&d<="9") ? nums[+d] : d).join("");
+}
+function todayArabicIndic(){
+  const d = new Date();
+  return arabicIndicDigits(d.getFullYear())+"/"+arabicIndicDigits(d.getMonth()+1)+"/"+arabicIndicDigits(d.getDate());
+}
+function gradeMeta(grade){
+  const map={
+    "ممتاز":     {emoji:"🌟", comment:"تفوّق رائع",              color:"#1a8563"},
+    "جيد جدًا":  {emoji:"👏", comment:"أحسنت",                   color:"#7a1f2b"},
+    "جيد":       {emoji:"🙂", comment:"واصل التقدم",             color:"#a9821e"},
+    "مقبول":     {emoji:"📘", comment:"بحاجة لمزيد من المراجعة", color:"#8a6d1f"},
+    "ضعيف":      {emoji:"📕", comment:"راجع الدروس جيدًا",       color:"#a5352a"}
+  };
+  return map[grade] || map["جيد"];
+}
+function renderCertificateDOM(name, r){
+  const cert = document.getElementById("certificate");
+  const gm = gradeMeta(r.grade);
+  cert.innerHTML = `
+    <div class="cert-frame">
+      <div class="cert-title">نافع المدني</div>
+      <div class="cert-subtitle">اختبار مراجعة الإمام نافع — النموذج ${arabicOrdinal(state.modelNumber)}</div>
+      <div class="cert-name-line">الطالب/ـة: <b>${escapeHtml(name)}</b></div>
+      <div class="cert-hr"></div>
+      <div class="cert-badge"></div>
+      <div class="cert-pct">${arabicIndicDigits(r.pct)}%</div>
+      <div class="cert-points">${arabicIndicDigits(r.total)} من ${arabicIndicDigits(r.max)} نقطة</div>
+      <div class="cert-grade" style="color:${gm.color}">${gm.emoji} ${r.grade} — ${gm.comment}</div>
+      <div class="cert-breakdown">
+        <span>اختيار من متعدد: ${arabicIndicDigits(r.mcqCorrect)}/${arabicIndicDigits(r.mcqTotal)}</span>
+        <span class="sep">|</span>
+        <span>صواب وخطأ: ${arabicIndicDigits(r.tfCorrect)}/${arabicIndicDigits(r.tfTotal)}</span>
+        <span class="sep">|</span>
+        <span>مقالي: ${arabicIndicDigits(r.essayScore)}/${arabicIndicDigits(r.essayMax)}</span>
+      </div>
+      <div class="cert-date">${todayArabicIndic()}</div>
+      <div class="cert-footer2">
+        وفق كتاب: تاريخ القراء العشرة ورواتهم — الشيخ عبد الفتاح القاضي<br>
+        معاهد القراءات الأزهرية
+      </div>
+    </div>
+  `;
+  return cert;
+}
+function getCertificateCanvas(){
+  const cert = document.getElementById("certificate");
+  const fontsReady = (document.fonts && document.fonts.ready) ? document.fonts.ready : Promise.resolve();
+  return fontsReady.then(()=> html2canvas(cert, {scale:2, backgroundColor:"#fffdf6", useCORS:true, allowTaint:true}));
+}
+function certFileName(name, ext){
+  return "شهادة-"+name.replace(/\s+/g,"_")+"-الامام_نافع."+ext;
+}
+function downloadBlob(blob, fileName){
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url; a.download = fileName;
+  document.body.appendChild(a); a.click(); document.body.removeChild(a);
+  setTimeout(()=>URL.revokeObjectURL(url), 4000);
+}
+function closeModal(){
+  document.getElementById("modalOverlay").classList.remove("show");
+}
+function escapeHtml(s){
+  return s.replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+}
+
+function downloadCertificate(r){
+  const name = (state.studentName||"").trim() || "الطالب/ـة";
+  renderCertificateDOM(name, r);
+  showModal("جاري تجهيز الشهادة...", "<p>يرجى الانتظار لحظات...</p>", false);
+  setTimeout(()=>{
+    getCertificateCanvas().then(canvas=>{
+      canvas.toBlob(blob=>{
+        closeModal();
+        downloadBlob(blob, certFileName(name,"png"));
+      }, "image/png");
+    }).catch(()=>{
+      showModal("تعذر إصدار الشهادة", "<p>تأكد من اتصالك بالإنترنت (لتحميل مكتبة إنشاء الصورة) ثم أعد المحاولة.</p>", true);
+    });
+  }, 150);
+}
+
+/* ============================================================
+   إرسال النتيجة: اسم ← اختيار المنصة ← إرسال الشهادة كصورة
+   ============================================================ */
+function startSendResultFlow(r){
+  const pageInput = document.getElementById("studentNameInput");
+  if(pageInput) state.studentName = pageInput.value.trim();
+  if(!state.studentName){
+    askNameModal(r);
+  } else {
+    choosePlatformModal(r);
+  }
+}
+
+function askNameModal(r){
+  showModal("قبل الإرسال، ما اسمك؟", `
+    <p>سيظهر هذا الاسم على الشهادة المُرسَلة.</p>
+    <input type="text" id="modalNameInput" placeholder="اكتب اسمك الكامل"
+      style="width:100%;padding:11px 12px;border-radius:10px;border:1.5px solid var(--parchment-2);font-family:'Tajawal';font-size:15px;margin-top:6px;box-sizing:border-box">
+    <button class="close-modal" id="confirmNameBtn" style="margin-top:14px;background:var(--gold-600)">متابعة</button>
+  `, false);
+  const input = document.getElementById("modalNameInput");
+  input.focus();
+  const confirmName = ()=>{
+    const val = input.value.trim();
+    if(!val){ input.style.borderColor="var(--danger)"; input.focus(); return; }
+    state.studentName = val;
+    const pageInput = document.getElementById("studentNameInput");
+    if(pageInput) pageInput.value = val;
+    choosePlatformModal(r);
+  };
+  document.getElementById("confirmNameBtn").onclick=confirmName;
+  input.onkeydown=(e)=>{ if(e.key==="Enter") confirmName(); };
+}
+
+function choosePlatformModal(r){
+  showModal("اختر وسيلة الإرسال", `
+    <p>سيتم تجهيز الشهادة باسم: <b>${escapeHtml(state.studentName)}</b></p>
+    <div class="share-row">
+      <button class="share-btn wa" id="sendWaBtn">📲 واتساب</button>
+      <button class="share-btn tg" id="sendTgBtn">✈️ تيليجرام</button>
+    </div>
+    <p style="margin-top:10px;font-size:12px">على الجوال ستفتح نافذة المشاركة مباشرة مع صورة الشهادة جاهزة للإرسال. على الحاسوب سيتم تنزيل الصورة تلقائيًا مع فتح المحادثة لإرفاقها يدويًا.</p>
+  `, true);
+  document.getElementById("sendWaBtn").onclick=()=>doSendCertificate("whatsapp", r);
+  document.getElementById("sendTgBtn").onclick=()=>doSendCertificate("telegram", r);
+}
+
+async function doSendCertificate(platform, r){
+  const name = state.studentName || "الطالب/ـة";
+  renderCertificateDOM(name, r);
+  showModal("جاري تجهيز الشهادة...", "<p>يرجى الانتظار لحظات...</p>", false);
+
+  let canvas;
+  try{
+    canvas = await getCertificateCanvas();
+  }catch(e){
+    showModal("تعذر إصدار الشهادة", "<p>تأكد من اتصالك بالإنترنت (لتحميل مكتبة إنشاء الصورة) ثم أعد المحاولة.</p>", true);
+    return;
+  }
+
+  const fileName = certFileName(name, "png");
+  const captionText = "تم اجتيازي لاختبار مراجعة الإمام نافع — النتيجة: "+r.pct+"% ("+r.grade+")";
+
+  canvas.toBlob(async (blob)=>{
+    if(!blob){
+      showModal("تعذر إصدار الشهادة", "<p>حدث خطأ غير متوقع، حاول مرة أخرى.</p>", true);
+      return;
+    }
+    // المحاولة الأولى: مشاركة مباشرة (تفتح نافذة النظام وتظهر فيها واتساب/تيليجرام مع الصورة مرفقة تلقائيًا)
+    if(navigator.canShare){
+      try{
+        const file = new File([blob], fileName, {type:"image/png"});
+        if(navigator.canShare({files:[file]})){
+          await navigator.share({files:[file], title:"شهادة مراجعة الإمام نافع", text:captionText});
+          showModal("تم الإرسال 🎉", "<p>تم فتح نافذة المشاركة وإرسال الشهادة بنجاح.</p>", true);
+          return;
+        }
+      }catch(e){
+        if(e && e.name==="AbortError"){ closeModal(); return; }
+        /* تابع إلى الحل البديل بالأسفل */
+      }
+    }
+    // الحل البديل: تنزيل الصورة وفتح محادثة جاهزة لإرفاقها يدويًا
+    downloadBlob(blob, fileName);
+    const encodedText = encodeURIComponent(captionText+"\n(أرفق صورة الشهادة التي تم تنزيلها الآن باسم: "+fileName+")");
+    if(platform==="whatsapp") window.open("https://wa.me/?text="+encodedText, "_blank");
+    else window.open("https://t.me/share/url?url=&text="+encodedText, "_blank");
+    showModal("تم تنزيل الشهادة 🎉", `<p>متصفحك لا يدعم الإرفاق التلقائي هنا، فتم تنزيل صورة الشهادة (${fileName}) وفتحنا لك ${platform==='whatsapp'?'واتساب':'تيليجرام'}. أرفق الصورة من مجلد التنزيلات لإكمال الإرسال.</p>`, true);
+  }, "image/png");
+}
+
+/* ============================================================
+   نوافذ منبثقة: مشاركة / تثبيت
+   ============================================================ */
+function showModal(title, bodyHtml, closable=true){
+  const overlay=document.getElementById("modalOverlay");
+  const box=document.getElementById("modalBox");
+  box.innerHTML = `<h3>${title}</h3>${bodyHtml}${closable? '<button class="close-modal" id="closeModalBtn">إغلاق</button>':''}`;
+  overlay.classList.add("show");
+  if(closable){
+    document.getElementById("closeModalBtn").onclick=()=>overlay.classList.remove("show");
+  }
+}
+
+function showShareAppModal(){
+  const text = encodeURIComponent("جرّب تطبيق مراجعة الإمام نافع لطلبة معاهد القراءات 📖");
+  showModal("مشاركة التطبيق", `
+    <p>لمشاركة التطبيق مع الطلاب عبر واتساب أو تيليجرام، أرفق ملف التطبيق (nafi-app.html) مباشرة من ملفاتك، ويمكنك أيضًا إرسال رسالة تعريفية سريعًا:</p>
+    <div class="share-row">
+      <button class="share-btn wa" onclick="window.open('https://wa.me/?text=${text}','_blank')">📤 واتساب</button>
+      <button class="share-btn tg" onclick="window.open('https://t.me/share/url?url=&text=${text}','_blank')">📤 تيليجرام</button>
+    </div>
+  `);
+}
+
+function showInstallModal(){
+  showModal("حفظ التطبيق على جهازك", `
+    <p><b>آيفون / آيباد (Safari):</b> اضغط زر المشاركة ⬆️ ثم اختر "إضافة إلى الشاشة الرئيسية". ستظهر أيقونة التطبيق تلقائيًا على شاشتك الرئيسية.</p>
+    <p><b>أندرويد (Chrome):</b> اضغط قائمة ⋮ أعلى الشاشة ثم اختر "إضافة إلى الشاشة الرئيسية" أو "تثبيت التطبيق".</p>
+    <p><b>ويندوز / ماك (Chrome أو Edge):</b> اضغط على أيقونة التثبيت ⊕ في شريط العنوان، أو من القائمة اختر "تثبيت التطبيق". يعمل التطبيق كبرنامج مستقل بأيقونته الخاصة.</p>
+    <p><b>تابلت:</b> نفس خطوات أندرويد أو آيفون بحسب نظام الجهاز.</p>
+    <p><b>لأي جهاز:</b> يمكنك أيضًا الاحتفاظ بملف التطبيق نفسه (nafi-app.html) وفتحه في أي وقت دون إنترنت لعرض الأسئلة (تحتاج إنترنت فقط عند إصدار شهادة الصورة).</p>
+    <button class="close-modal" id="downloadIconBtn" style="margin-top:10px;background:var(--gold-600)">⬇️ تنزيل أيقونة التطبيق (لإرسالها أو استخدامها كشعار)</button>
+  `);
+  const iconBtn = document.getElementById("downloadIconBtn");
+  if(iconBtn){
+    iconBtn.onclick = ()=>{
+      if(window.__appIconBlob){
+        downloadBlob(window.__appIconBlob, "أيقونة-"+APP_SHORT_NAME+".png");
+      }
+    };
+  }
+}
+
+document.getElementById("homeTopBtn").onclick=()=>{
+  if(state.view==="quiz"){ confirmGoHome(); }
+  else { state.view="home"; let bar=document.getElementById("navBar"); if(bar) bar.remove(); headerSub.textContent="بنك أسئلة القراءات العشر"; render(); }
+};
+document.getElementById("modalOverlay").onclick=(e)=>{
+  if(e.target.id==="modalOverlay") e.currentTarget.classList.remove("show");
+};
+
+/* توليد أيقونة بسيطة وربطها بالصفحة (لدعم الحفظ على الشاشة الرئيسية عبر أندرويد/آيفون/ويندوز/ماك/تابلت) */
+const APP_SHORT_NAME = "الامام_نافع";
+(function setupIcon(){
+  try{
+    const c=document.createElement("canvas"); c.width=512; c.height=512;
+    const ctx=c.getContext("2d");
+    const grad=ctx.createLinearGradient(0,0,512,512);
+    grad.addColorStop(0,"#0b3d2e"); grad.addColorStop(1,"#146b4f");
+    ctx.fillStyle=grad; ctx.beginPath(); ctx.arc(256,256,256,0,Math.PI*2); ctx.fill();
+    ctx.lineWidth=26; ctx.strokeStyle="#c9a227"; ctx.stroke();
+    ctx.beginPath(); ctx.arc(256,256,225,0,Math.PI*2); ctx.lineWidth=4; ctx.strokeStyle="#e6c866"; ctx.stroke();
+    ctx.fillStyle="#e6c866"; ctx.font="bold 240px serif"; ctx.textAlign="center"; ctx.textBaseline="middle";
+    ctx.fillText("ن", 256, 278);
+    const url=c.toDataURL("image/png");
+    const link1=document.createElement("link"); link1.rel="icon"; link1.href=url; document.head.appendChild(link1);
+    const link2=document.createElement("link"); link2.rel="apple-touch-icon"; link2.href=url; document.head.appendChild(link2);
+    const manifest={
+      name:"مراجعة الإمام نافع",
+      short_name:"الإمام نافع",
+      start_url:".", display:"standalone",
+      background_color:"#f7f1e1", theme_color:"#0b3d2e",
+      icons:[
+        {src:url, sizes:"512x512", type:"image/png"},
+        {src:url, sizes:"192x192", type:"image/png"}
+      ]
+    };
+    const mblob=new Blob([JSON.stringify(manifest)], {type:"application/json"});
+    const mlink=document.createElement("link"); mlink.rel="manifest"; mlink.href=URL.createObjectURL(mblob);
+    document.head.appendChild(mlink);
+    c.toBlob(blob=>{ window.__appIconBlob = blob; }, "image/png");
+  }catch(e){}
+})();
+
+render();
+</script>
+</body>
+</html>
